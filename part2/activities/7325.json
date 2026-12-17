@@ -1,7 +1,6 @@
 {
     "expectedQuestions":  14,
     "activityId":  "7325",
-    "text":  "",
     "audioUrls":  [
                       "/media/toeic_course_problems/audio/ets21_test1_13.mp3",
                       "/media/toeic_course_problems/audio/sound_1619508285_1619510794.mp3",
@@ -18,10 +17,6 @@
                       "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_5_11.mp3",
                       "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_5_27.mp3"
                   ],
-    "videos":  [
-
-               ],
-    "html":  "",
     "complete":  true,
     "questions":  [
                       {
@@ -30,13 +25,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "13",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -56,14 +44,10 @@
                                                              "explanation":  "Đáp án đúng: C\nBạn có thể giúp tôi phỏng vấn một số ứng viên xin việc được không?\n(A) Phòng họp.\n(B) Cảm ơn vì lời giới thiệu.\n(C) Tôi có thể, bắt đầu vào Thứ Tư.\nDựa vào nghĩa của từng lựa chọn\n→ chọn đáp án C"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/ets21_test1_13.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -72,13 +56,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "21",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -98,14 +75,10 @@
                                                              "explanation":  "Đáp án đúng: B\nBạn có thể yêu cầu một nhân viên kỹ thuật tới sửa cái cửa được không?\n(A) Trên kệ cao nhất.\n(B) Martina nói rằng cô ấy có thể sửa chữa.\n(C) Vâng, chúng tôi sẽ lau sàn.\nDựa vào nghĩa của từng đáp án (không cần một nhân viên kỹ thuật vì Martina có thể sửa được)\n→ chọn đáp án B"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_1619508285_1619510794.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -114,13 +87,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "16",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -140,14 +106,10 @@
                                                              "explanation":  "Đáp án đúng: C\nTại sao chúng ta không đi nghỉ ở London nhỉ?\n(A) Thật tốt, cảm ơn.\n(B) Tại đại lý du lịch.\n(C) Vâng, nghe tuyệt vời đấy.\nCâu trả lời mang hàm ý rủ rê, đề xuất 1 ý tưởng nào đó\n→ chọn đáp án C"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_1619592449_1619593825.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -156,13 +118,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "15",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -182,14 +137,10 @@
                                                              "explanation":  "Đáp án đúng: B\nVui lòng giao các hồ sơ kế toán này cho ông Zhang.\n(A) Người quản lý kế toán cấp cao mới.\n(B) Chắc chắn rồi, tôi sẽ đưa chúng ngay bây giờ.\n(C) Một hợp đồng đã ký\nDựa vào nghĩa của từng lựa chọn\n→ chọn đáp án B"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/ets21_test1_15.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -198,13 +149,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "24",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -224,14 +168,10 @@
                                                              "explanation":  "Đáp án đúng: A\nSao chúng ta không chụp một tấm ảnh nhóm nhỉ?\n(A) Chắc chắn rồi, hãy chụp nó trên bậc thang.\n(B) Một máy ảnh kỹ thuật số.\n(C) Vâng, cô ấy trông thật hấp dẫn trong bức ảnh này.\nĐây là câu hỏi đề nghị, đáp án A đồng ý với đề nghị ‘take a picture’ và nói thêm ‘ let\u0027s do it on the steps’, chọn A."
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_1_24.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -240,13 +180,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "27",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -266,14 +199,10 @@
                                                              "explanation":  "Đáp án đúng: C\nBạn có muốn mượn cuốn sách này khi tôi đọc xong nó không?\n(A) Cô Watson sẽ dẫn đầu nhóm.\n(B) Tôi sẽ đặt bàn cho bữa tối.\n(C) Không, tôi sẽ lấy nó từ thư viện.\nĐây là câu hỏi đề nghị, loại đáp án A vì có từ ‘leading’ phát âm gần giống ‘reading’ trên câu hỏi, đáp án B loại vì có từ lặp lại với từ ‘book’ nhưng không liên quan đến câu hỏi, do đó chọn C."
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_1_27.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -282,13 +211,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "28",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -308,14 +230,10 @@
                                                              "explanation":  "Đáp án đúng: A\nBạn có thể đăng thông báo này ở cửa trước không?\n(A) Chắc chắn rồi, đợi một chút. =\u003e chọn\n(B) Vâng, anh ấy đã ứng tuyển cho vị trí này. =\u003e cũng có từ \"post\" nhưng nghĩa không hề liên quan =\u003e loại\n(C) Họ đã đưa ra thông báo hôm qua. =\u003e cũng có từ \"announcement\" nhưng nội dung không hề liên quan =\u003e loại"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_3_28.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -324,13 +242,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "31",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -350,14 +261,10 @@
                                                              "explanation":  "Đáp án đúng: C\nSao bạn không mang máy ảnh theo nhỉ?\n(A) Trong một khung hình. =\u003e có từ \"frame\" liên quan đến \"camera\", tuy nhiên ý nghĩa cả câu không liên quan =\u003e loại\n(B) Một nhiếp ảnh gia nghiệp dư. =\u003e có từ \"photographer\" liên quan đến \"camera\", tuy nhiên ý nghĩa cả câu không liên quan =\u003e loại\n(C) Thực ra, tôi không có máy ảnh. =\u003e chọn"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_3_31.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -366,13 +273,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "14",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -392,14 +292,10 @@
                                                              "explanation":  "Đáp án đúng: C\nBạn có thể đón khách hàng của chúng ta từ sân bay sớm nhất có thể không?\n(A) Đó là chuyến bay nội địa. =\u003e có cụm \"domestic flight\" liên quan đến \"airport\", tuy nhiên ý nghĩa cả câu không liên quan =\u003e loại\n(B) Hãy kiểm tra hợp đồng ấy. =\u003e nội dung không liên quan =\u003e loại\n(C) Chắc chắn rồi, tôi sẽ đi ngay bây giờ. =\u003e chọn"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_4_14.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -408,13 +304,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "17",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -434,14 +323,10 @@
                                                              "explanation":  "Đáp án đúng: A\nBạn có thể cho tôi địa chỉ e-mail của bộ phận bán hàng không?\n(A) Tôi sẽ gửi cho bạn. =\u003e chọn\n(B) Đó là giá bán trong thời gian giới hạn. =\u003e có từ \"sale\" nghe gần giống \"sales\" để bẫy, ý nghĩa không hề liên quan =\u003e loại\n(C) Thật là một chiếc váy đẹp! =\u003e có từ \"dress\" nghe gần giống \"address\" để bẫy, ý nghĩa không hề liên quan =\u003e loại"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_4_17.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -450,13 +335,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "25",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -476,14 +354,10 @@
                                                              "explanation":  "Đáp án đúng: C\nChẳng phải chúng ta nên sớm thông báo tới khách hàng về việc thay đổi chính sách sao?\n(A) Vâng, đó là đồ nội thất đặt theo yêu cầu. =\u003e có từ \"custom\" nghe gần giống \"customer\" để bẫy, ý nghĩa không hề liên quan =\u003e loại\n(B) Đó là đơn đăng kí của tôi. =\u003e có từ \"form\" nghe gần giống \"inform\" để bẫy, ý nghĩa không hề liên quan =\u003e loại\n(C) Tôi sẽ cho họ biết. =\u003e chọn"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_4_25.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -492,13 +366,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "29",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -518,14 +385,10 @@
                                                              "explanation":  "Đáp án đúng: C\nBạn có muốn ra ngoài ăn trưa không?\n(A) Nó rất ngon. =\u003e câu hỏi “Would you like” là lời mời, lời đề nghị, chứ không phải hỏi về cảm nhận =\u003e loại\n(B) Đèn sẽ tắt sau 7 giờ tối. =\u003e cũng có \"go out\" nhưng ý nghĩa không hề liên quan =\u003e loại\n(C) Khi nào bạn được nghỉ? =\u003e ý muốn hỏi khi nào được nghỉ trưa để cùng đi ăn trưa =\u003e chọn"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_4_29.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -534,13 +397,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "11",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -560,14 +416,10 @@
                                                              "explanation":  "Đáp án đúng: C\nTôi in tài liệu được không?\n(A) Nó có màu đen trắng. =\u003e nội dung không hề liên quan =\u003e loại\n(B) Cái này không phải của tôi. =\u003e có từ \"mine\" nghe gần giống \"mind\" để bẫy, ý nghĩa không hề liên quan =\u003e loại\n(C) Không vấn đề gì. Bạn cứ in đi. =\u003e chọn"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_5_11.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       },
                       {
@@ -576,13 +428,6 @@
                                        "questions":  [
                                                          {
                                                              "number":  "27",
-                                                             "prompt":  "",
-                                                             "imageUrls":  [
-
-                                                                           ],
-                                                             "audioUrls":  [
-
-                                                                           ],
                                                              "options":  [
                                                                              {
                                                                                  "key":  "A",
@@ -602,20 +447,13 @@
                                                              "explanation":  "Đáp án đúng: C\nBạn có sẵn sàng tổ chức hội nghị không?\n(A) Diễn giả chính. =\u003e nội dung cả câu không liên quan =\u003e loại\n(B) Liên quan đến sở thích của người tiêu dùng. =\u003e có từ \"preferences\" nghe gần giống \"conference\" để bẫy, ý nghĩa không hề liên quan =\u003e loại\n(C) Chà, còn tùy xem khi nào nó diễn ra. =\u003e chọn"
                                                          }
                                                      ],
-                                       "context":  "",
                                        "type":  "mcq"
                                    },
                           "audioUrls":  [
                                             "/media/toeic_course_problems/audio/sound_eco_toeic_1000_test_5_27.mp3"
-                                        ],
-                          "imageUrls":  [
-
                                         ]
                       }
                   ],
     "title":  "Luyện tập: Trắc nghiệm format TOEIC",
-    "lessonTitle":  "Câu đề nghị, yêu cầu",
-    "imageUrls":  [
-
-                  ]
+    "lessonTitle":  "Câu đề nghị, yêu cầu"
 }
