@@ -1,0 +1,124 @@
+{
+  "unitId": 433,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Tổng quan về question 1-5",
+      "activities": [
+        {
+          "id": "19703",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19703.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Cách làm bài dạng bài không có liên từ",
+      "activities": [
+        {
+          "id": "19704",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19704.json"
+        },
+        {
+          "id": "20025",
+          "title": "Luyện tập: Bài tập luyện tập",
+          "dataFile": "activities/20025.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Cách làm bài dạng bài có liên từ",
+      "activities": [
+        {
+          "id": "19705",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19705.json"
+        },
+        {
+          "id": "20026",
+          "title": "Luyện tập: Bài tập luyện tập",
+          "dataFile": "activities/20026.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Luyện tập với samples",
+      "activities": [
+        {
+          "id": "19872",
+          "title": "Luyện tập: Sample set 1",
+          "dataFile": "activities/19872.json"
+        },
+        {
+          "id": "19873",
+          "title": "Luyện tập: Sample set 2",
+          "dataFile": "activities/19873.json"
+        },
+        {
+          "id": "19874",
+          "title": "Luyện tập: Sample set 3",
+          "dataFile": "activities/19874.json"
+        },
+        {
+          "id": "19875",
+          "title": "Luyện tập: Sample set 4",
+          "dataFile": "activities/19875.json"
+        },
+        {
+          "id": "19876",
+          "title": "Luyện tập: Sample set 5",
+          "dataFile": "activities/19876.json"
+        },
+        {
+          "id": "19877",
+          "title": "Luyện tập: Sample set 6",
+          "dataFile": "activities/19877.json"
+        },
+        {
+          "id": "19878",
+          "title": "Luyện tập: Sample set 7",
+          "dataFile": "activities/19878.json"
+        },
+        {
+          "id": "19879",
+          "title": "Luyện tập: Sample set 8",
+          "dataFile": "activities/19879.json"
+        },
+        {
+          "id": "19880",
+          "title": "Luyện tập: Sample set 9",
+          "dataFile": "activities/19880.json"
+        },
+        {
+          "id": "19881",
+          "title": "Luyện tập: Sample set 10",
+          "dataFile": "activities/19881.json"
+        },
+        {
+          "id": "19882",
+          "title": "Luyện tập: Sample set 11",
+          "dataFile": "activities/19882.json"
+        },
+        {
+          "id": "19883",
+          "title": "Luyện tập: Sample set 12",
+          "dataFile": "activities/19883.json"
+        },
+        {
+          "id": "19884",
+          "title": "Luyện tập: Sample set 13",
+          "dataFile": "activities/19884.json"
+        },
+        {
+          "id": "19885",
+          "title": "Luyện tập: Sample set 14",
+          "dataFile": "activities/19885.json"
+        }
+      ]
+    }
+  ]
+}

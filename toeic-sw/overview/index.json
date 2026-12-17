@@ -1,0 +1,27 @@
+{
+  "unitId": 427,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Tổng quan về TOEIC Speaking",
+      "activities": [
+        {
+          "id": "19729",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19729.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Tổng quan về TOEIC Writing",
+      "activities": [
+        {
+          "id": "19702",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19702.json"
+        }
+      ]
+    }
+  ]
+}

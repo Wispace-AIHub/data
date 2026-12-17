@@ -1,0 +1,67 @@
+{
+  "id": 36,
+  "slug": "toeic-sw",
+  "title": "TOEIC Speaking & Writing",
+  "units": [
+    {
+      "id": 427,
+      "title": "Tổng quan TOEIC Speaking & Writing",
+      "dataFile": "overview/index.json",
+      "activityCount": 2
+    },
+    {
+      "id": 428,
+      "title": "[Speaking] Questions 1-2: Read a text aloud",
+      "activityCount": 120,
+      "dataFile": "428/index.json"
+    },
+    {
+      "id": 429,
+      "title": "[Speaking] Questions 3-4: Describe a picture",
+      "activityCount": 14,
+      "dataFile": "429/index.json"
+    },
+    {
+      "id": 430,
+      "title": "[Speaking] Questions 5-7: Respond to questions",
+      "activityCount": 12,
+      "dataFile": "430/index.json"
+    },
+    {
+      "id": 431,
+      "title": "[Speaking] Questions 8-10: Respond to questions using information provided",
+      "activityCount": 13,
+      "dataFile": "431/index.json"
+    },
+    {
+      "id": 432,
+      "title": "[Speaking] Question 11: Express an opinion",
+      "activityCount": 16,
+      "dataFile": "432/index.json"
+    },
+    {
+      "id": 433,
+      "title": "[Writing] Questions 1-5: Describe a picture",
+      "activityCount": 19,
+      "dataFile": "433/index.json"
+    },
+    {
+      "id": 434,
+      "title": "[Writing] Questions 6-7: Respond to an email",
+      "activityCount": 20,
+      "dataFile": "434/index.json"
+    },
+    {
+      "id": 435,
+      "title": "[Writing] Question 8: Write an opinion essay",
+      "activityCount": 42,
+      "dataFile": "435/index.json"
+    },
+    {
+      "id": 436,
+      "title": "PRACTICE ZONE",
+      "activityCount": 2,
+      "dataFile": "436/index.json"
+    }
+  ]
+}

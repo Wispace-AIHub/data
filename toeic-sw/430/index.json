@@ -1,0 +1,89 @@
+{
+  "unitId": 430,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Tổng quan câu hỏi 5-7",
+      "activities": [
+        {
+          "id": "19738",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19738.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Câu hỏi 5-6",
+      "activities": [
+        {
+          "id": "19739",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19739.json"
+        },
+        {
+          "id": "20019",
+          "title": "Luyện tập: Bài tập luyện tập",
+          "dataFile": "activities/20019.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Câu hỏi 7",
+      "activities": [
+        {
+          "id": "19740",
+          "title": "Video bài giảng: Lý thuyết",
+          "dataFile": "activities/19740.json"
+        },
+        {
+          "id": "20020",
+          "title": "Luyện tập: Bài tập luyện tập",
+          "dataFile": "activities/20020.json"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Luyện tập với samples",
+      "activities": [
+        {
+          "id": "19958",
+          "title": "Luyện tập: Sample set 1",
+          "dataFile": "activities/19958.json"
+        },
+        {
+          "id": "19959",
+          "title": "Luyện tập: Sample set 2",
+          "dataFile": "activities/19959.json"
+        },
+        {
+          "id": "19960",
+          "title": "Luyện tập: Sample set 3",
+          "dataFile": "activities/19960.json"
+        },
+        {
+          "id": "19961",
+          "title": "Luyện tập: Sample set 4",
+          "dataFile": "activities/19961.json"
+        },
+        {
+          "id": "19962",
+          "title": "Luyện tập: Sample set 5",
+          "dataFile": "activities/19962.json"
+        },
+        {
+          "id": "19963",
+          "title": "Luyện tập: Sample set 6",
+          "dataFile": "activities/19963.json"
+        },
+        {
+          "id": "19964",
+          "title": "Luyện tập: Sample set 7",
+          "dataFile": "activities/19964.json"
+        }
+      ]
+    }
+  ]
+}
