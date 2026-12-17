@@ -7,17 +7,91 @@
     {
       "id": "921589",
       "title": "Nguyên âm /ɑʊ/ > Âm bắt đầu",
-      "text": "Nguyên âm /ɑʊ/ > Âm bắt đầu\nhour/our\nGiờ của chúng tôi\nounce\nOunce\nout\nNgoài\nhour/our\n/'aʊər/\n\nGiờ của chúng tôi\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu"
+      "text": "Nguyên âm /ɑʊ/ > Âm bắt đầu\nhour/our\nGiờ của chúng tôi\nounce\nOunce\nout\nNgoài\nhour/our\n/'aʊər/\n\nGiờ của chúng tôi\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu",
+      "audioItems": [
+        {
+          "text": "hour/our",
+          "audioUrl": "/media/pron_media/sound/original_hour.mp3"
+        },
+        {
+          "text": "ounce",
+          "audioUrl": "/media/pron_media/sound/original_ounce.mp3"
+        },
+        {
+          "text": "out",
+          "audioUrl": "/media/pron_media/sound/original_out.mp3"
+        }
+      ]
     },
     {
       "id": "921590",
       "text": "Nguyên âm /ɑʊ/ > Âm ở giữa\nbrown\nNâu\ncount\nĐếm\ndoubt\nNghi ngờ\ndown\nXuống\nmouse\nChuột\nsound\nÂm thanh\namount\nSố tiền\nflour/flower\nPhấn hoa\nsurround\nVây quanh\ntowel\nKhăn tắm\nbrown\n/braʊn/\n\nNâu\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu",
-      "title": "Nguyên âm /ɑʊ/ > Âm ở giữa"
+      "title": "Nguyên âm /ɑʊ/ > Âm ở giữa",
+      "audioItems": [
+        {
+          "text": "brown",
+          "audioUrl": "/media/pron_media/sound/original_brown.mp3"
+        },
+        {
+          "text": "count",
+          "audioUrl": "/media/pron_media/sound/original_count.mp3"
+        },
+        {
+          "text": "doubt",
+          "audioUrl": "/media/pron_media/sound/original_doubt.mp3"
+        },
+        {
+          "text": "down",
+          "audioUrl": "/media/pron_media/sound/original_down.mp3"
+        },
+        {
+          "text": "mouse",
+          "audioUrl": "/media/pron_media/sound/original_mouse.mp3"
+        },
+        {
+          "text": "sound",
+          "audioUrl": "/media/pron_media/sound/original_sound.mp3"
+        },
+        {
+          "text": "amount",
+          "audioUrl": "/media/pron_media/sound/original_amount.mp3"
+        },
+        {
+          "text": "flour/flower",
+          "audioUrl": "/media/pron_media/sound/original_flour.mp3"
+        },
+        {
+          "text": "surround",
+          "audioUrl": "/media/pron_media/sound/original_surround.mp3"
+        },
+        {
+          "text": "towel",
+          "audioUrl": "/media/pron_media/sound/original_towel.mp3"
+        }
+      ]
     },
     {
       "id": "921591",
       "text": "Nguyên âm /ɑʊ/ > Âm kết thúc\ncow\nCon bò\nhow\nLàm sao\nnow\nHiện nay\neyebrow\nLông mày\ncow\n/kaʊ/\n\nCon bò\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu",
-      "title": "Nguyên âm /ɑʊ/ > Âm kết thúc"
+      "title": "Nguyên âm /ɑʊ/ > Âm kết thúc",
+      "audioItems": [
+        {
+          "text": "cow",
+          "audioUrl": "/media/pron_media/sound/original_cow.mp3"
+        },
+        {
+          "text": "how",
+          "audioUrl": "/media/pron_media/sound/original_how.mp3"
+        },
+        {
+          "text": "now",
+          "audioUrl": "/media/pron_media/sound/original_now.mp3"
+        },
+        {
+          "text": "eyebrow",
+          "audioUrl": "/media/pron_media/sound/original_eyebrow.mp3"
+        }
+      ]
     }
   ],
   "expectedQuestions": 3

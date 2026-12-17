@@ -7,17 +7,83 @@
     {
       "id": "921592",
       "title": "Nguyên âm /ɔɪ/ > Âm bắt đầu",
-      "text": "Nguyên âm /ɔɪ/ > Âm bắt đầu\noil\nDầu\noil\n/oɪl/\n\nDầu\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu"
+      "text": "Nguyên âm /ɔɪ/ > Âm bắt đầu\noil\nDầu\noil\n/oɪl/\n\nDầu\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu",
+      "audioItems": [
+        {
+          "text": "oil",
+          "audioUrl": "/media/pron_media/sound/original_oil.mp3"
+        }
+      ]
     },
     {
       "id": "921593",
       "text": "Nguyên âm /ɔɪ/ > Âm ở giữa\nchoice\nSự lựa chọn\njoin\nTham gia\njoint\nChung\nnoise\nTiếng ồn\npoint\nĐiểm\navoid\nTránh\nloyal\nTrung thành\npoison\nThuốc độc\nappointment\nCuộc hẹn\nemployee\nNhân viên\nchoice\n/tʃoɪs/\n\nSự lựa chọn\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu",
-      "title": "Nguyên âm /ɔɪ/ > Âm ở giữa"
+      "title": "Nguyên âm /ɔɪ/ > Âm ở giữa",
+      "audioItems": [
+        {
+          "text": "choice",
+          "audioUrl": "/media/pron_media/sound/original_choice.mp3"
+        },
+        {
+          "text": "join",
+          "audioUrl": "/media/pron_media/sound/original_join.mp3"
+        },
+        {
+          "text": "joint",
+          "audioUrl": "/media/pron_media/sound/original_joint.mp3"
+        },
+        {
+          "text": "noise",
+          "audioUrl": "/media/pron_media/sound/original_noise.mp3"
+        },
+        {
+          "text": "point",
+          "audioUrl": "/media/pron_media/sound/original_point.mp3"
+        },
+        {
+          "text": "avoid",
+          "audioUrl": "/media/pron_media/sound/original_avoid.mp3"
+        },
+        {
+          "text": "loyal",
+          "audioUrl": "/media/pron_media/sound/original_loyal.mp3"
+        },
+        {
+          "text": "poison",
+          "audioUrl": "/media/pron_media/sound/original_poison.mp3"
+        },
+        {
+          "text": "appointment",
+          "audioUrl": "/media/pron_media/sound/original_appointment.mp3"
+        },
+        {
+          "text": "employee",
+          "audioUrl": "/media/pron_media/sound/original_employee.mp3"
+        }
+      ]
     },
     {
       "id": "921594",
       "text": "Nguyên âm /ɔɪ/ > Âm kết thúc\nboy\nCon trai\ntoy\nĐồ chơi\ndestroy\nHủy hoại\nenjoy\nThưởng thức\nboy\n/boɪ/\n\nCon trai\n\nChỉnh tốc độ đọc: 0.75 1 1.25\nTự động chuyển câu",
-      "title": "Nguyên âm /ɔɪ/ > Âm kết thúc"
+      "title": "Nguyên âm /ɔɪ/ > Âm kết thúc",
+      "audioItems": [
+        {
+          "text": "boy",
+          "audioUrl": "/media/pron_media/sound/original_boy.mp3"
+        },
+        {
+          "text": "toy",
+          "audioUrl": "/media/pron_media/sound/original_toy.mp3"
+        },
+        {
+          "text": "destroy",
+          "audioUrl": "/media/pron_media/sound/original_destroy.mp3"
+        },
+        {
+          "text": "enjoy",
+          "audioUrl": "/media/pron_media/sound/original_enjoy.mp3"
+        }
+      ]
     }
   ],
   "expectedQuestions": 3
